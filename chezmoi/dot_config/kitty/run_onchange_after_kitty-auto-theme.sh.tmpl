@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Kitty version: {{ output "kitty" "--version" -}}
+# Kitten version: {{ output "kitten" "--version" -}}
+set -o pipefail
+
+echo "[$(pwd)] Dumping kitten themes ..."
+kitten themes --dump-theme "Modus Operandi" >| light-theme.auto.conf
+kitten themes --dump-theme "Modus Vivendi" >| dark-theme.auto.conf
+kitten themes --dump-theme "Modus Operandi" >| no-preference-theme.auto.conf
