@@ -4,6 +4,8 @@
   environment.systemPackages = with pkgs; [
     tmux
     tree
+    neovim
+    emacs
   ];
 
   nix.package = pkgs.lix;
