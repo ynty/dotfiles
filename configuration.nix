@@ -1,9 +1,9 @@
 { pkgs, ... }: {
   # List packages installed in system profile. To search by name, run:
   # $ nix-env -qaP | grep wget
-  environment.systemPackages = [
-    pkgs.tmux
-    pkgs.tree
+  environment.systemPackages = with pkgs; [
+    tmux
+    tree
   ];
 
   nix.package = pkgs.lix;
@@ -13,9 +13,6 @@
 
   # Enable alternative shell support in nix-darwin.
   # programs.fish.enable = true;
-
-  # Set Git commit hash for darwin-version.
-  # system.configurationRevision = self.rev or self.dirtyRev or null;
 
   # Used for backwards compatibility, please read the changelog before changing.
   # $ darwin-rebuild changelog

@@ -20,6 +20,12 @@
       nixpkgs-unstable,
       nix-darwin,
     }:
+    let
+      # Set Git commit hash for darwin-version.
+      confRev = { ... }: {
+        system.configurationRevision = self.rev or self.dirtyRev or null;
+      };
+    in
     {
       # packages = builtins.mapAttrs (system: pkgs: {
       #   hello = pkgs.hello;
@@ -27,7 +33,10 @@
       # }) inputs.nixpkgs.legacyPackages;
 
       darwinConfigurations."hikats-Virtual-Machine" = nix-darwin.lib.darwinSystem {
-        modules = [ ./configuration.nix ];
+        modules = [
+          ./configuration.nix
+          confRev
+        ];
       };
 
       formatter.aarch64-darwin = nixpkgs.legacyPackages.aarch64-darwin.nixfmt-tree;
