@@ -16,6 +16,13 @@
         nixpkgs.follows = "nixpkgs";
       };
     };
+
+    home-manager = {
+      url = "github:nix-community/home-manager/release-26.05";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+      };
+    };
   };
 
   outputs =
@@ -24,6 +31,7 @@
       nixpkgs,
       nixpkgs-unstable,
       nix-darwin,
+      home-manager,
     }:
     let
       # Set Git commit hash for darwin-version.
