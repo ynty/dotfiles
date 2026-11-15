@@ -4,6 +4,7 @@
   environment.systemPackages = with pkgs; [
     tmux
     tree
+    fastfetch
     neovim
     emacs
   ];
