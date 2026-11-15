@@ -2,8 +2,13 @@
   description = "A very basic flake";
 
   inputs = {
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
-    nixpkgs-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+    nixpkgs = {
+      url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    };
+
+    nixpkgs-unstable = {
+      url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+    };
 
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin/nix-darwin-26.05";
@@ -34,8 +39,8 @@
 
       darwinConfigurations."hikats-Virtual-Machine" = nix-darwin.lib.darwinSystem {
         modules = [
-          ./configuration.nix
           confRev
+          ./configuration.nix
         ];
       };
 
