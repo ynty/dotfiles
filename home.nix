@@ -3,6 +3,14 @@
 
   programs.home-manager.enable = true;
 
+  programs.git = {
+    enable = true;
+  };
+
+  programs.jujutsu = {
+    enable = true;
+  };
+
   programs.emacs = {
     enable = true;
   };
