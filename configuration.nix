@@ -9,6 +9,13 @@
     emacs
   ];
 
+  users.users."hikat" = {
+    home = "/Users/hikat";
+    description = "hikat";
+  };
+
+  system.primaryUser = "hikat";
+
   nix.package = pkgs.lix;
 
   # Necessary for using flakes on this system.
