@@ -6,7 +6,6 @@
     tree
     fastfetch
     neovim
-    emacs
   ];
 
   users.users."hikat" = {
