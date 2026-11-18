@@ -2,23 +2,23 @@
   description = "A very basic flake";
 
   inputs = {
-    nixpkgs = {
+    nixpkgs-stable = {
       url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
     };
 
-    nixpkgs-unstable = {
+    nixpkgs = {
       url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     };
 
     nix-darwin = {
-      url = "github:nix-darwin/nix-darwin/nix-darwin-26.05";
+      url = "github:nix-darwin/nix-darwin";
       inputs = {
         nixpkgs.follows = "nixpkgs";
       };
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager";
       inputs = {
         nixpkgs.follows = "nixpkgs";
       };
@@ -29,7 +29,7 @@
     inputs@{
       self,
       nixpkgs,
-      nixpkgs-unstable,
+      nixpkgs-stable,
       nix-darwin,
       home-manager,
     }:
