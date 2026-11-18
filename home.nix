@@ -1,4 +1,9 @@
-{ ... }: {
+{ ... }: 
+let
+  commitUserName = "tng072";
+  commitUserEmail = "tn072g@outlook.com";
+in
+{
   home.stateVersion = "26.05";
 
   programs.home-manager = {
@@ -7,10 +12,22 @@
 
   programs.git = {
     enable = true;
+    settings = {
+      user = {
+        name = commitUserName;
+        email = commitUserEmail;
+      };
+    };
   };
 
   programs.jujutsu = {
     enable = true;
+    settings = {
+      user = {
+        name = commitUserName;
+        email = commitUserEmail;
+      };
+    };
   };
 
   programs.emacs = {
