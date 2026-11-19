@@ -9,11 +9,20 @@
   ];
 
   users.users."hikat" = {
+    uid = 501;
     home = "/Users/hikat";
-    description = "hikat";
+    # description = "hikat";
+    shell = pkgs.bash;
   };
 
+  users.knownUsers = [ "hikat" ];
+
   system.primaryUser = "hikat";
+
+  environment.shells = with pkgs; [
+    zsh
+    bash
+  ];
 
   nix = {
     package = pkgs.lix;
@@ -25,6 +34,8 @@
 
   # Enable alternative shell support in nix-darwin.
   # programs.fish.enable = true;
+  programs.zsh.enable = true;
+  programs.bash.enable = true;
 
   # Used for backwards compatibility, please read the changelog before changing.
   # $ darwin-rebuild changelog
