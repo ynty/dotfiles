@@ -38,4 +38,16 @@ in
     enable = true;
     client.enable = true;
   };
+
+  programs.opencode = {
+    enable = true;
+  };
+
+  programs.codex = {
+    enable = true;
+  };
+
+  programs.pi-coding-agent = {
+    enable = true;
+  };
 }
