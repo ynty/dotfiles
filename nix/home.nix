@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 let
   commitUserName = "tng072";
   commitUserEmail = "tn072g@outlook.com";
@@ -9,6 +9,10 @@ in
   programs.home-manager = {
     enable = true;
   };
+
+  home.packages = with pkgs; [
+    chatgpt  # Codex GUI App
+  ];
 
   programs.git = {
     enable = true;
