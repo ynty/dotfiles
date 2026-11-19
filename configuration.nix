@@ -15,12 +15,13 @@
 
   system.primaryUser = "hikat";
 
-  nix.package = pkgs.lix;
-
-  # Necessary for using flakes on this system.
-  nix.settings.experimental-features = "nix-command flakes";
-
-  nix.settings.trusted-users = [ "hikat" ];
+  nix = {
+    package = pkgs.lix;
+    settings = {
+      experimental-features = "nix-command flakes";
+      trusted-users = [ "hikat" ];
+    };
+  };
 
   # Enable alternative shell support in nix-darwin.
   # programs.fish.enable = true;
