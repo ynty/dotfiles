@@ -48,13 +48,13 @@
       darwinConfigurations."hikats-Virtual-Machine" = nix-darwin.lib.darwinSystem {
         modules = [
           confRev
-          ./configuration.nix
+          ./nix/configuration.nix
           home-manager.darwinModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.extraSpecialArgs = { inherit inputs; };
-            home-manager.users."hikat" = ./home.nix;
+            home-manager.users."hikat" = ./nix/home.nix;
           }
         ];
       };
