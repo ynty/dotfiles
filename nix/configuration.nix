@@ -6,6 +6,7 @@
     tree
     fastfetch
     neovim
+    tailscale-gui
   ];
 
   users.users."hikat" = {
@@ -43,6 +44,10 @@
   programs.zsh.enable = true;
   programs.bash.enable = true;
 
+  # services.tailscale = {
+  #   enable = true;
+  # };
+
   # Used for backwards compatibility, please read the changelog before changing.
   # $ darwin-rebuild changelog
   system.stateVersion = 7;
@@ -54,6 +59,7 @@
     pkg:
     builtins.elem (lib.getName pkg) [
       "chatgpt"
+      "tailscale-gui"
     ];
 
 }
