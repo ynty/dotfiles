@@ -31,8 +31,8 @@
       trusted-users = [ "hikat" ];
       substituters = [
         "https://mirror.sjtu.edu.cn/nix-channels/store"
-	"https://mirrors.ustc.edu.cn/nix-channels/store"
-	"https://cache.nixos.org"
+        "https://mirrors.ustc.edu.cn/nix-channels/store"
+        "https://cache.nixos.org"
       ];
       # trusted-public-keys = [ ];
     };

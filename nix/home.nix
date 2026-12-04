@@ -11,7 +11,7 @@ in
   };
 
   home.packages = with pkgs; [
-    chatgpt  # Codex GUI App
+    chatgpt # Codex GUI App
   ];
 
   programs.git = {
