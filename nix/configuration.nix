@@ -55,11 +55,5 @@
   # The platform the configuration will be used on.
   nixpkgs.hostPlatform = "aarch64-darwin";
 
-  nixpkgs.config.allowUnfreePredicate =
-    pkg:
-    builtins.elem (lib.getName pkg) [
-      "chatgpt"
-      "tailscale-gui"
-    ];
-
+  nixpkgs.config.allowUnfree = true;
 }
