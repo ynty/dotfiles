@@ -6,7 +6,7 @@
     tree
     fastfetch
     neovim
-    tailscale-gui
+    # tailscale-gui
   ];
 
   users.users."hikat" = {
