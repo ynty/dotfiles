@@ -39,6 +39,7 @@
       nixpkgs-stable,
       nix-darwin,
       home-manager,
+      omp,
     }:
     let
       # Set Git commit hash for darwin-version.
