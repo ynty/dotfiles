@@ -1,4 +1,8 @@
 { pkgs, lib, ... }: {
+  imports = [
+    # ./tailscale.nix
+  ];
+
   # List packages installed in system profile. To search by name, run:
   # $ nix-env -qaP | grep wget
   environment.systemPackages = with pkgs; [
@@ -6,7 +10,6 @@
     tree
     fastfetch
     neovim
-    # tailscale-gui
   ];
 
   users.users."hikat" = {
@@ -43,10 +46,6 @@
   # programs.fish.enable = true;
   programs.zsh.enable = true;
   programs.bash.enable = true;
-
-  # services.tailscale = {
-  #   enable = true;
-  # };
 
   # Used for backwards compatibility, please read the changelog before changing.
   # $ darwin-rebuild changelog
