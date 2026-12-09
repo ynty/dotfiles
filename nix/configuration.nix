@@ -1,13 +1,22 @@
-{ pkgs, lib, ... }: {
+{
+  pkgs,
+  lib,
+  rex,
+  ...
+}:
+{
   # List packages installed in system profile. To search by name, run:
   # $ nix-env -qaP | grep wget
-  environment.systemPackages = with pkgs; [
-    tmux
-    tree
-    fastfetch
-    neovim
-    # tailscale-gui
-  ];
+  environment.systemPackages =
+    with pkgs;
+    [
+      tmux
+      tree
+      fastfetch
+      neovim
+      # tailscale-gui
+    ]
+    ++ [ rex.packages.aarch64-darwin.default ];
 
   users.users."hikat" = {
     uid = 501;

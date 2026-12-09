@@ -39,6 +39,7 @@
       nixpkgs-stable,
       nix-darwin,
       home-manager,
+      rex,
     }:
     let
       # Set Git commit hash for darwin-version.
@@ -64,6 +65,8 @@
             home-manager.users."hikat" = ./nix/home.nix;
           }
         ];
+
+        specialArgs = { inherit rex; };
       };
 
       formatter.aarch64-darwin = nixpkgs.legacyPackages.aarch64-darwin.nixfmt-tree;

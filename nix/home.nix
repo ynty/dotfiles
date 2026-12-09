@@ -4,6 +4,10 @@ let
   commitUserEmail = "tn072g@outlook.com";
 in
 {
+  imports = [
+    # rex.homeManagerModules.default
+  ];
+
   home.stateVersion = "26.05";
 
   programs.home-manager = {
