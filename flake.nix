@@ -48,7 +48,7 @@
       darwinConfigurations."hikats-Virtual-Machine" = nix-darwin.lib.darwinSystem {
         modules = [
           confRev
-          ./nix/configuration.nix
+          ./nix/configuration
           home-manager.darwinModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
