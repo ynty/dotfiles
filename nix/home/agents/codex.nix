@@ -5,5 +5,5 @@
   };
 
   # Codex GUI App (ChatGPT)
-  home.packages = [ pkgs.chatgpt ];
+  home.packages = [ pkgs.chatgpt pkgs.cc-switch ];
 }
