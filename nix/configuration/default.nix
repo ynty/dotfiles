@@ -29,7 +29,7 @@
   ];
 
   nix = {
-    package = pkgs.lix;
+    package = if pkgs.stdenv.hostPlatform.isDarwin then pkgs.lix else pkgs.nix;
     settings = {
       experimental-features = "nix-command flakes";
       trusted-users = [ "hikat" ];
