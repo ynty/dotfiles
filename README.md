@@ -2,6 +2,8 @@
 
 ## Setup on Mac with [nix-darwin] (WIP)
 
+> NOTE: This is an archive, don't use it!
+
 Apple Silicon Mac with macOS 26 or newer is required.
 
 After setting up your machine and installing command-line tools, install [Lix] (a Nix implementation with modern nix-installer):
@@ -20,8 +22,6 @@ sudo nix run \
 ```
 
 ## Setup on Mac with [Homebrew] (WIP)
-
-> NOTE: This is an archive, don't use it!
 
 After setting up your machine and installing command-line tools, install [Homebrew]:
 
